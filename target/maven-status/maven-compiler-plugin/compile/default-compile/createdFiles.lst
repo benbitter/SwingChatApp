@@ -1,0 +1,8 @@
+com\chat\server\Server.class
+com\chat\server\ClientHandler.class
+com\chat\Main.class
+com\chat\client\ClientMain.class
+com\chat\client\ClientConnection.class
+com\chat\client\ClientUI$1.class
+com\chat\client\ClientUI.class
+com\chat\server\Database.class
